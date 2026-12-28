@@ -104,7 +104,7 @@ export const copy: Record<Lang, Copy> = {
       'En intive / Cencosud arquitecturé un ecosistema Micro Frontend con Module Federation y lideré un Design System multi-tenant en React. En GlobalLogic / Synchrony desarrollé microfrontends de pago para un cliente financiero internacional, en un entorno 100% en inglés.',
       'En Kaitel / Itti / ueno bank construí backoffices y canales web de tarjetas, con Node.js, Fastify, React, Kong y arquitectura hexagonal. Me importa la calidad real: TDD, Testing Library y mutation testing.',
     ],
-    languages: 'Idiomas: Español nativo · Inglés B2 / PTE Level 3',
+    languages: 'Idiomas: Español nativo · Inglés C1',
     skills: [
       {
         title: 'Frontend',
@@ -374,7 +374,7 @@ export const copy: Record<Lang, Copy> = {
       'At intive / Cencosud I architected a Micro Frontend ecosystem with Module Federation and led a multi-tenant React Design System. At GlobalLogic / Synchrony I built payment microfrontends for an international financial client, in a fully English-speaking environment.',
       'At Kaitel / Itti / ueno bank I built card backoffices and web channels with Node.js, Fastify, React, Kong, and hexagonal architecture. I care about real quality: TDD, Testing Library, and mutation testing.',
     ],
-    languages: 'Languages: Spanish native · English B2 / PTE Level 3',
+    languages: 'Languages: Spanish native · English C1',
     skills: [
       {
         title: 'Frontend',
