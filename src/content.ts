@@ -34,6 +34,10 @@ export type Copy = {
   heroTitle: string
   heroLead: string
   heroMeta: string
+  heroPortraitAlt: string
+  headerPortraitAlt: string
+  aboutPortraitAlt: string
+  companiesTitle: string
   aboutTitle: string
   aboutBody: string[]
   languages: string
@@ -90,6 +94,10 @@ export const copy: Record<Lang, Copy> = {
     heroLead:
       'Diseño arquitecturas Micro Frontend, Design Systems y productos web de alta escala para fintech y retail.',
     heroMeta: 'Córdoba, Argentina · Remoto',
+    heroPortraitAlt: 'Retrato al aire libre de Eduardo Nicolás Quintana',
+    headerPortraitAlt: 'Eduardo Nicolás Quintana',
+    aboutPortraitAlt: 'Retrato de estudio de Eduardo Nicolás Quintana',
+    companiesTitle: 'Empresas y equipos',
     aboutTitle: 'Frontend de producto, con criterio de arquitectura',
     aboutBody: [
       'Soy Senior Frontend & Full-Stack Engineer con más de 7 años construyendo aplicaciones web para fintech y retail. Trabajo de punta a punta: interfaz, estado, APIs y la forma en que varios equipos entregan en paralelo.',
@@ -356,6 +364,10 @@ export const copy: Record<Lang, Copy> = {
     heroLead:
       'I design Micro Frontend architectures, Design Systems, and high-scale web products for fintech and retail.',
     heroMeta: 'Córdoba, Argentina · Remote',
+    heroPortraitAlt: 'Outdoor portrait of Eduardo Nicolás Quintana',
+    headerPortraitAlt: 'Eduardo Nicolás Quintana',
+    aboutPortraitAlt: 'Studio portrait of Eduardo Nicolás Quintana',
+    companiesTitle: 'Companies and teams',
     aboutTitle: 'Product frontend, with architectural judgment',
     aboutBody: [
       'I am a Senior Frontend & Full-Stack Engineer with 7+ years building web applications for fintech and retail. I work across UI, state, APIs, and the way several teams ship in parallel.',
