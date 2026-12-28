@@ -129,7 +129,7 @@ export default function App() {
       <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
         <div className="wrap nav">
           <a className="brand" href="#top" aria-label={t.headerPortraitAlt}>
-            <img src={portraitLibrary} alt="" />
+            <img src={portraitStudio} alt="" />
           </a>
           <button
             className="menu-btn"
@@ -214,7 +214,7 @@ export default function App() {
             <div className="about-grid">
               <div className="about-copy reveal">
                 <figure className="about-portrait">
-                  <img src={portraitStudio} alt={t.aboutPortraitAlt} />
+                  <img src={portraitLibrary} alt={t.aboutPortraitAlt} />
                 </figure>
                 {t.aboutBody.map((paragraph) => (
                   <p key={paragraph}>{paragraph}</p>

@@ -415,9 +415,16 @@ h2 {
   gap: clamp(24px, 4vw, 48px);
 }
 
+.about-copy::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
 .about-portrait {
-  margin: 0 0 20px;
-  width: min(220px, 100%);
+  float: left;
+  margin: 4px clamp(14px, 2.2vw, 22px) 10px 0;
+  width: clamp(132px, 34%, 240px);
   aspect-ratio: 1;
   overflow: hidden;
   border-radius: 22px;
@@ -836,6 +843,12 @@ h2 {
 }
 
 @media (max-width: 560px) {
+  .about-portrait {
+    width: clamp(112px, 38vw, 148px);
+    margin: 2px 14px 8px 0;
+    border-radius: 18px;
+  }
+
   .hero-actions .btn-ghost {
     width: 100%;
   }
@@ -851,6 +864,14 @@ h2 {
   .role {
     grid-template-columns: 14px minmax(0, 1fr);
     gap: 10px;
+  }
+}
+
+@media (max-width: 379px) {
+  .about-portrait {
+    float: none;
+    width: min(180px, 62%);
+    margin: 0 0 16px;
   }
 }
 

@@ -96,7 +96,7 @@ export const copy: Record<Lang, Copy> = {
     heroMeta: 'Córdoba, Argentina · Remoto',
     heroPortraitAlt: 'Retrato al aire libre de Eduardo Nicolás Quintana',
     headerPortraitAlt: 'Eduardo Nicolás Quintana',
-    aboutPortraitAlt: 'Retrato de estudio de Eduardo Nicolás Quintana',
+    aboutPortraitAlt: 'Retrato de Eduardo Nicolás Quintana',
     companiesTitle: 'Empresas y equipos',
     aboutTitle: 'Frontend de producto, con criterio de arquitectura',
     aboutBody: [
@@ -366,7 +366,7 @@ export const copy: Record<Lang, Copy> = {
     heroMeta: 'Córdoba, Argentina · Remote',
     heroPortraitAlt: 'Outdoor portrait of Eduardo Nicolás Quintana',
     headerPortraitAlt: 'Eduardo Nicolás Quintana',
-    aboutPortraitAlt: 'Studio portrait of Eduardo Nicolás Quintana',
+    aboutPortraitAlt: 'Portrait of Eduardo Nicolás Quintana',
     companiesTitle: 'Companies and teams',
     aboutTitle: 'Product frontend, with architectural judgment',
     aboutBody: [
