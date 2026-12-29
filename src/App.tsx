@@ -17,13 +17,38 @@ function prefersReducedMotion() {
   return window.matchMedia('(prefers-reduced-motion: reduce)').matches
 }
 
-function LogoMark({ id }: { id: LogoId }) {
+function LogoMark({ id, decorative = false }: { id: LogoId; decorative?: boolean }) {
   const logo = logos[id]
   return (
-    <span className={`logo-mark${logo.tone ? ` is-${logo.tone}` : ''}`}>
-      <img src={logo.src} alt={logo.alt} />
+    <span
+      className={`logo-mark${logo.tone ? ` is-${logo.tone}` : ''}`}
+      aria-hidden={decorative || undefined}
+    >
+      <img src={logo.src} alt={decorative ? '' : logo.alt} />
       {id === 'intive' && <span>intive</span>}
     </span>
+  )
+}
+
+const marqueeCopies = 3
+
+function CompanyMarquee({ label }: { label: string }) {
+  return (
+    <div className="company-marquee reveal" role="region" aria-label={label}>
+      <div className="company-strip">
+        {Array.from({ length: marqueeCopies * 2 }, (_, copyIndex) => (
+          <div
+            className="company-track"
+            key={copyIndex}
+            aria-hidden={copyIndex > 0 ? true : undefined}
+          >
+            {companyStrip.map((id) => (
+              <LogoMark key={`${copyIndex}-${id}`} id={id} decorative={copyIndex > 0} />
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
   )
 }
 
@@ -194,12 +219,8 @@ export default function App() {
         <section className="companies">
           <div className="wrap">
             <p className="kicker reveal">{t.companiesTitle}</p>
-            <div className="company-strip reveal">
-              {companyStrip.map((id) => (
-                <LogoMark key={id} id={id} />
-              ))}
-            </div>
           </div>
+          <CompanyMarquee label={t.companiesTitle} />
         </section>
 
         <section id="about">

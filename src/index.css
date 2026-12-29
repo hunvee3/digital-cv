@@ -338,20 +338,33 @@ img {
   border-top: 1px solid var(--line);
 }
 
-.company-strip,
 .logo-row {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 12px 16px;
+  margin-bottom: 12px;
+}
+
+.company-marquee {
+  margin-top: 16px;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 8%, #000 92%, transparent);
 }
 
 .company-strip {
-  margin-top: 16px;
+  display: flex;
+  width: max-content;
+  animation: company-marquee 42s linear infinite;
+  will-change: transform;
 }
 
-.logo-row {
-  margin-bottom: 12px;
+.company-track {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  padding-right: 28px;
 }
 
 .logo-mark {
@@ -360,6 +373,7 @@ img {
   gap: 8px;
   min-height: 36px;
   max-width: 100%;
+  flex: 0 0 auto;
 }
 
 .logo-mark img {
@@ -781,6 +795,15 @@ h2 {
   }
 }
 
+@keyframes company-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
 @media (max-width: 980px) {
   .hero {
     grid-template-columns: 1fr;
@@ -896,6 +919,27 @@ h2 {
     animation: none !important;
     transform: none !important;
   }
+
+  .company-marquee {
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .company-strip {
+    width: min(var(--max), calc(100% - (var(--gutter) * 2)));
+    margin: 0 auto;
+    flex-wrap: wrap;
+    animation: none !important;
+  }
+
+  .company-track {
+    flex-wrap: wrap;
+    padding-right: 0;
+  }
+
+  .company-track + .company-track {
+    display: none;
+  }
 }
 
 @media print {
@@ -919,5 +963,26 @@ h2 {
   .reveal {
     opacity: 1;
     transform: none;
+  }
+
+  .company-marquee {
+    mask-image: none;
+    -webkit-mask-image: none;
+  }
+
+  .company-strip {
+    width: min(var(--max), calc(100% - (var(--gutter) * 2)));
+    margin: 0 auto;
+    flex-wrap: wrap;
+    animation: none !important;
+  }
+
+  .company-track {
+    flex-wrap: wrap;
+    padding-right: 0;
+  }
+
+  .company-track + .company-track {
+    display: none;
   }
 }
