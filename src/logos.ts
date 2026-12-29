@@ -6,6 +6,7 @@ import globallogic from './assets/logos/globallogic.png'
 import synchrony from './assets/logos/synchrony.svg'
 import andina from './assets/logos/andina.png'
 import lavoz from './assets/logos/lavoz.svg'
+import wg from './assets/logos/wg.png'
 import unt from './assets/logos/unt.png'
 import holcim from './assets/logos/holcim.svg'
 import medium from './assets/logos/medium.svg'
@@ -20,6 +21,7 @@ export type LogoId =
   | 'synchrony'
   | 'andina'
   | 'lavoz'
+  | 'wg'
   | 'unt'
   | 'holcim'
   | 'medium'
@@ -34,6 +36,7 @@ export const logos: Record<LogoId, { src: string; alt: string; tone?: 'dark' | '
   synchrony: { src: synchrony, alt: 'Synchrony' },
   andina: { src: andina, alt: 'Coca-Cola Andina' },
   lavoz: { src: lavoz, alt: 'La Voz del Interior' },
+  wg: { src: wg, alt: 'Grupo WG' },
   unt: { src: unt, alt: 'Universidad Nacional de Tucumán' },
   holcim: { src: holcim, alt: 'Holcim' },
   medium: { src: medium, alt: 'Medium' },
@@ -49,6 +52,7 @@ export const roleLogos: Record<string, LogoId[]> = {
   ecobuy: ['ecobuy'],
   cocacola: ['andina'],
   lavoz: ['lavoz'],
+  wg: ['wg'],
 }
 
 export const projectLogos: Record<string, LogoId[]> = {
@@ -70,5 +74,6 @@ export const companyStrip: LogoId[] = [
   'andina',
   'ecobuy',
   'lavoz',
+  'wg',
   'unt',
 ]
