@@ -316,6 +316,7 @@ img {
   content: "";
   position: absolute;
   inset: 0;
+  z-index: 2;
   border: 1px solid rgba(255, 255, 255, 0.4);
   border-radius: inherit;
   pointer-events: none;
@@ -329,8 +330,17 @@ img {
   object-fit: cover;
   object-position: center 18%;
   transform-origin: center 30%;
-  animation: portrait-zoom 16s ease-in-out infinite alternate;
   will-change: transform;
+}
+
+.portrait-bg {
+  z-index: 0;
+  animation: portrait-zoom-bg 16s ease-in-out infinite alternate;
+}
+
+.portrait-fg {
+  z-index: 1;
+  animation: portrait-zoom-fg 16s ease-in-out infinite alternate;
 }
 
 .companies {
@@ -450,6 +460,7 @@ h2 {
   height: 100%;
   object-fit: cover;
   object-position: center 16%;
+  transform: scaleX(-1);
 }
 
 .about-copy p {
@@ -716,9 +727,17 @@ h2 {
   overflow-wrap: anywhere;
 }
 
-.writing-item p,
-.edu-list {
+.writing-item p {
   margin: 0;
+  color: var(--muted);
+}
+
+.education-title {
+  margin-top: 48px;
+}
+
+.edu-list {
+  margin: 18px 0 0;
   padding: 0;
   list-style: none;
   color: var(--muted);
@@ -786,12 +805,21 @@ h2 {
   }
 }
 
-@keyframes portrait-zoom {
+@keyframes portrait-zoom-bg {
   from {
     transform: scale(1);
   }
   to {
-    transform: scale(1.28);
+    transform: scale(1.1);
+  }
+}
+
+@keyframes portrait-zoom-fg {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.32);
   }
 }
 
@@ -919,27 +947,6 @@ h2 {
     animation: none !important;
     transform: none !important;
   }
-
-  .company-marquee {
-    mask-image: none;
-    -webkit-mask-image: none;
-  }
-
-  .company-strip {
-    width: min(var(--max), calc(100% - (var(--gutter) * 2)));
-    margin: 0 auto;
-    flex-wrap: wrap;
-    animation: none !important;
-  }
-
-  .company-track {
-    flex-wrap: wrap;
-    padding-right: 0;
-  }
-
-  .company-track + .company-track {
-    display: none;
-  }
 }
 
 @media print {
@@ -964,7 +971,9 @@ h2 {
     opacity: 1;
     transform: none;
   }
+}
 
+@media (prefers-reduced-motion: reduce), print {
   .company-marquee {
     mask-image: none;
     -webkit-mask-image: none;

@@ -28,6 +28,10 @@ export type Project = {
 
 export type Copy = {
   metaTitle: string
+  skip: string
+  menuOpen: string
+  menuClose: string
+  languageLabel: string
   nav: { about: string; experience: string; projects: string; writing: string; contact: string }
   contactCta: string
   heroKicker: string
@@ -71,6 +75,7 @@ export const links = {
   phone: '+54 9 381 6161425',
   phoneHref: 'tel:+5493816161425',
   linkedin: 'https://www.linkedin.com/in/eduardo-nicol%C3%A1s-quintana',
+  linkedinDisplay: 'linkedin.com/in/eduardo-nicolás-quintana',
   mediumTheory:
     'https://medium.com/intive-developers/microservices-high-quality-code-development-the-theory-dea2a32dbac5',
   mediumPractice:
@@ -81,6 +86,10 @@ export const links = {
 export const copy: Record<Lang, Copy> = {
   es: {
     metaTitle: 'Eduardo Nicolás Quintana — Senior Frontend Engineer',
+    skip: 'Saltar',
+    menuOpen: 'Menú',
+    menuClose: 'Cerrar',
+    languageLabel: 'Idioma',
     nav: {
       about: 'Sobre mí',
       experience: 'Experiencia',
@@ -317,7 +326,7 @@ export const copy: Record<Lang, Copy> = {
           { label: 'Motor', value: 'Unity 3D' },
           { label: 'Estado', value: 'Sitio público' },
         ],
-        href: 'https://muvifa.github.io/museo/',
+        href: links.museum,
         hrefLabel: 'Abrir museo',
       },
     ],
@@ -327,12 +336,12 @@ export const copy: Record<Lang, Copy> = {
       {
         title: 'Microservices: High quality code development — The Theory',
         meta: 'intive · Abril 2023',
-        href: 'https://medium.com/intive-developers/microservices-high-quality-code-development-the-theory-dea2a32dbac5',
+        href: links.mediumTheory,
       },
       {
         title: 'Microservices: High quality code development — Going into practice',
         meta: 'intive · Junio 2023',
-        href: 'https://medium.com/intive-developers/microservices-high-quality-code-development-going-into-practice-b468ea5b1a18',
+        href: links.mediumPractice,
       },
     ],
     educationTitle: 'Formación',
@@ -351,6 +360,10 @@ export const copy: Record<Lang, Copy> = {
   },
   en: {
     metaTitle: 'Eduardo Nicolás Quintana — Senior Frontend Engineer',
+    skip: 'Skip',
+    menuOpen: 'Menu',
+    menuClose: 'Close',
+    languageLabel: 'Language',
     nav: {
       about: 'About',
       experience: 'Experience',
@@ -587,7 +600,7 @@ export const copy: Record<Lang, Copy> = {
           { label: 'Engine', value: 'Unity 3D' },
           { label: 'Status', value: 'Public site' },
         ],
-        href: 'https://muvifa.github.io/museo/',
+        href: links.museum,
         hrefLabel: 'Open museum',
       },
     ],
@@ -597,12 +610,12 @@ export const copy: Record<Lang, Copy> = {
       {
         title: 'Microservices: High quality code development — The Theory',
         meta: 'intive · April 2023',
-        href: 'https://medium.com/intive-developers/microservices-high-quality-code-development-the-theory-dea2a32dbac5',
+        href: links.mediumTheory,
       },
       {
         title: 'Microservices: High quality code development — Going into practice',
         meta: 'intive · June 2023',
-        href: 'https://medium.com/intive-developers/microservices-high-quality-code-development-going-into-practice-b468ea5b1a18',
+        href: links.mediumPractice,
       },
     ],
     educationTitle: 'Education',
