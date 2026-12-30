@@ -34,6 +34,7 @@ export type Copy = {
   languageLabel: string
   nav: { about: string; experience: string; projects: string; writing: string; contact: string }
   contactCta: string
+  cvDownload: string
   heroKicker: string
   heroTitle: string
   heroLead: string
@@ -81,6 +82,18 @@ export const links = {
   mediumPractice:
     'https://medium.com/intive-developers/microservices-high-quality-code-development-going-into-practice-b468ea5b1a18',
   museum: 'https://muvifa.github.io/museo/',
+  portfolio: 'https://hunvee3.github.io/digital-cv/',
+}
+
+export const cvFiles: Record<Lang, { href: string; filename: string }> = {
+  es: {
+    href: 'cv/eduardo-nicolas-quintana-cv-es.pdf',
+    filename: 'Eduardo-Nicolas-Quintana-CV-ES.pdf',
+  },
+  en: {
+    href: 'cv/eduardo-nicolas-quintana-cv-en.pdf',
+    filename: 'Eduardo-Nicolas-Quintana-CV-EN.pdf',
+  },
 }
 
 export const copy: Record<Lang, Copy> = {
@@ -98,6 +111,7 @@ export const copy: Record<Lang, Copy> = {
       contact: 'Contacto',
     },
     contactCta: 'Contactar',
+    cvDownload: 'Descargar CV',
     heroKicker: 'Senior Frontend & Full-Stack Engineer',
     heroTitle: 'Eduardo Nicolás Quintana',
     heroLead:
@@ -372,6 +386,7 @@ export const copy: Record<Lang, Copy> = {
       contact: 'Contact',
     },
     contactCta: 'Contact',
+    cvDownload: 'Download CV',
     heroKicker: 'Senior Frontend & Full-Stack Engineer',
     heroTitle: 'Eduardo Nicolás Quintana',
     heroLead:

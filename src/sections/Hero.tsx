@@ -1,9 +1,10 @@
-import type { Copy } from '../content'
+import type { Copy, Lang } from '../content'
 import { links } from '../content'
+import { CvDownload } from '../components/CvDownload'
 import portraitOutdoorBg from '../assets/portrait-outdoor-bg.jpg'
 import portraitOutdoorFg from '../assets/portrait-outdoor-fg.webp'
 
-export function Hero({ t }: { t: Copy }) {
+export function Hero({ t, lang }: { t: Copy; lang: Lang }) {
   return (
     <section className="hero wrap">
       <div className="hero-copy">
@@ -15,6 +16,7 @@ export function Hero({ t }: { t: Copy }) {
           <a className="btn btn-primary" href="#experience">
             {t.nav.experience}
           </a>
+          <CvDownload t={t} lang={lang} />
           <a className="btn btn-ghost" href={`mailto:${links.email}`}>
             {links.email}
           </a>

@@ -761,6 +761,10 @@ h2 {
   overflow-wrap: anywhere;
 }
 
+.contact-download {
+  color: var(--accent);
+}
+
 .site-footer {
   padding: 28px 0 40px;
   color: var(--muted);
@@ -900,7 +904,7 @@ h2 {
     border-radius: 18px;
   }
 
-  .hero-actions .btn-ghost {
+  .hero-actions .btn {
     width: 100%;
   }
 

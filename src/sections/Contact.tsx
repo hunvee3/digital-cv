@@ -1,10 +1,11 @@
-import type { Copy } from '../content'
+import type { Copy, Lang } from '../content'
 import { links } from '../content'
+import { CvDownload } from '../components/CvDownload'
 import { ExternalLink } from '../components/ExternalLink'
 import { SectionHead } from '../components/SectionHead'
 import { revealDelay } from '../lib/style'
 
-export function Contact({ t }: { t: Copy }) {
+export function Contact({ t, lang }: { t: Copy; lang: Lang }) {
   return (
     <section id="contact">
       <div className="wrap">
@@ -24,6 +25,10 @@ export function Contact({ t }: { t: Copy }) {
           </article>
           <article className="card contact-card reveal" style={revealDelay(3, 80)}>
             <p>{t.location}</p>
+          </article>
+          <article className="card contact-card reveal" style={revealDelay(4, 80)}>
+            <p>CV</p>
+            <CvDownload t={t} lang={lang} className="contact-download" />
           </article>
         </div>
       </div>

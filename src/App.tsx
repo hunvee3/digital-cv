@@ -40,7 +40,7 @@ export default function App() {
       />
 
       <main id="top">
-        <Hero t={t} />
+        <Hero t={t} lang={lang} />
 
         <section className="companies">
           <div className="wrap">
@@ -53,7 +53,7 @@ export default function App() {
         <Experience t={t} />
         <Projects t={t} />
         <Writing t={t} />
-        <Contact t={t} />
+        <Contact t={t} lang={lang} />
       </main>
 
       <footer className="wrap site-footer">
